@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Jurnal X TITL B</title>
+  <link rel="manifest" href="./manifest.json">
 
   <!-- Ikon Pintasan Android & iPhone (Logo SMK KAL) -->
   <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1U9HDV0Q5z-Jn4F2dFeO3cN0ZIGR_kCTn">
@@ -17,6 +18,11 @@
     iframe { width: 100%; height: 100%; border: none; display: block; }
   </style>
 </head>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
 <body>
   <iframe src="https://script.google.com/macros/s/AKfycbwnDiWMWplEpZ-5gpFtKR1vFn2GogvqMfy_AimMc2c8t5j7U9RRRD8qQWSZPnMz_DlCzg/exec" allow="camera; microphone"></iframe>
 </body>
